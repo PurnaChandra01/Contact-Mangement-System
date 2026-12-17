@@ -36,14 +36,14 @@ ContactManagement/
 1. Clone this repository:
 
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+    git clone https://github.com/PurnaChandra01/Contact-Mangement-System
 
 
 2. Open the project folder in VS Code.
 
 3. Run the application:
 
-    python main.py or py main,py
+    python main.py or py main.py
 
 
 4. Follow the menu displayed in the terminal.
